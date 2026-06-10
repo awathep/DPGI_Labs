@@ -6,13 +6,11 @@
         xmlns:local="clr-namespace:WpfApp1"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <DockPanel Margin="10">
-        <Label Content="Label" DockPanel.Dock="Top" HorizontalAlignment="Center" Margin="5"/>
+    <Canvas Background="Cyan">
+        <Label Content="Label" Canvas.Left="20" Canvas.Top="20"/>
 
-        <Button Content="Button" DockPanel.Dock="Bottom" Width="80" Height="25" Margin="5"/>
+        <TextBox Text="text" Canvas.Left="40" Canvas.Top="40" Width="50"/>
 
-        <TextBox Text="TextBox" DockPanel.Dock="Left" Width="250" Margin="5"/>
-
-        <TextBox Text="TextBox" Margin="5"/>
-    </DockPanel>
+        <Button Content="button" Canvas.Left="60" Canvas.Top="60"/>
+    </Canvas>
 </Window>
