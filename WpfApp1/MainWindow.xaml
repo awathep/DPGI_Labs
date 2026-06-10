@@ -26,16 +26,16 @@
         <Border Grid.Row="0" BorderBrush="#FFCBBEBE" BorderThickness="2" CornerRadius="10" Margin="5"
                 Background="{StaticResource LinearPanelBrush}">
             <StackPanel Orientation="Horizontal" FocusManager.IsFocusScope="True">
-                <Button ToolTip="Відкрити" Width="50" Height="50">
+                <Button ToolTip="Відкрити" Command="Open" Width="50" Height="50">
                     <Image Source="images/open.png" />
                 </Button>
-                <Button ToolTip="Стерти" Width="50" Height="50">
+                <Button ToolTip="Стерти" Command="New" Width="50" Height="50">
                     <Image Source="images/clear.png" />
                 </Button>
-                <Button ToolTip="Копіювати" Width="50" Height="50">
+                <Button ToolTip="Копіювати" Command="Copy" Width="50" Height="50">
                     <Image Source="images/copy.png" />
                 </Button>
-                <Button ToolTip="Вставити" Width="50" Height="50">
+                <Button ToolTip="Вставити" Command="Paste" Width="50" Height="50">
                     <Image Source="images/paste.png" />
                 </Button>
             </StackPanel>
@@ -49,10 +49,16 @@
                     <RowDefinition Height="Auto" />
                 </Grid.RowDefinitions>
 
-                <TextBox Grid.Row="0" Name="inputTextBox" VerticalScrollBarVisibility="Auto" AcceptsReturn="True" Margin="5"/>
+                <TextBox Grid.Row="0" Name="inputTextBox" 
+                         FontSize="{Binding ElementName=fontSlider, Path=Value, UpdateSourceTrigger=PropertyChanged}"
+                         VerticalScrollBarVisibility="Auto" AcceptsReturn="True" Margin="5"/>
 
                 <DockPanel Grid.Row="1" Margin="5">
-                    <Button Content="OK" Style="{x:Null}" DockPanel.Dock="Bottom" Width="60" Height="25" HorizontalAlignment="Center"/>
+                    <Label Content="Розмір шрифту:" VerticalAlignment="Center" Margin="5,0"/>
+
+                    <Slider Name="fontSlider" Margin="4" MinWidth="150" Maximum="100" Minimum="12" Value="14" VerticalAlignment="Center"/>
+
+                    <Button Content="OK" Style="{x:Null}" Command="Save" DockPanel.Dock="Bottom" Width="60" Height="25" HorizontalAlignment="Right"/>
                 </DockPanel>
             </Grid>
         </Border>
