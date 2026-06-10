@@ -6,12 +6,27 @@
         xmlns:local="clr-namespace:WpfApp1"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <StackPanel>
-        <Label Content="Label" HorizontalAlignment="Center" Margin="5"/>
-        <TextBox Text="TextBox" Margin="10,2"/>
-        <TextBox Text="TextBox" Margin="10,2"/>
-        <TextBox Text="TextBox" Margin="10,2"/>
-        <TextBox Text="TextBox" Margin="10,2"/>
-        <Button Content="Button" Width="200" Margin="10" HorizontalAlignment="Center"/>
-    </StackPanel>
+    <WrapPanel Margin="15" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <Label Content="Label" VerticalAlignment="Center" Margin="0,0,5,0"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+
+        <Label Content="Label" VerticalAlignment="Center" Margin="0,0,5,0"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+        <TextBox Text="TextBox" Width="65" Margin="2"/>
+
+        <Button Content="Button" Width="80" Height="25" Margin="250,15,250,0"/>
+    </WrapPanel>
 </Window>
