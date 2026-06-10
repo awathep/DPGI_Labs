@@ -2,30 +2,47 @@
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="TextEditor" Height="450" Width="800">
+
+    <Window.Resources>
+        <LinearGradientBrush x:Key="LinearPanelBrush" StartPoint="0,0" EndPoint="1,0">
+            <GradientStop Color="Yellow" Offset="0.0" />
+            <GradientStop Color="Cyan" Offset="0.5" />
+            <GradientStop Color="Yellow" Offset="1.0" />
+        </LinearGradientBrush>
+
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderBrush" Value="White" />
+        </Style>
+    </Window.Resources>
+
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto" />
             <RowDefinition Height="*" />
         </Grid.RowDefinitions>
 
-        <Border Grid.Row="0" BorderBrush="#FFCBBEBE" BorderThickness="2" CornerRadius="10" Margin="5">
+        <Border Grid.Row="0" BorderBrush="#FFCBBEBE" BorderThickness="2" CornerRadius="10" Margin="5"
+                Background="{StaticResource LinearPanelBrush}">
             <StackPanel Orientation="Horizontal" FocusManager.IsFocusScope="True">
-                <Button ToolTip="Відкрити" Margin="5" Width="50" Height="50">
+                <Button ToolTip="Відкрити" Width="50" Height="50">
                     <Image Source="images/open.png" />
                 </Button>
-                <Button ToolTip="Стерти" Margin="5" Width="50" Height="50">
+                <Button ToolTip="Стерти" Width="50" Height="50">
                     <Image Source="images/clear.png" />
                 </Button>
-                <Button ToolTip="Копіювати" Margin="5" Width="50" Height="50">
+                <Button ToolTip="Копіювати" Width="50" Height="50">
                     <Image Source="images/copy.png" />
                 </Button>
-                <Button ToolTip="Вставити" Margin="5" Width="50" Height="50">
+                <Button ToolTip="Вставити" Width="50" Height="50">
                     <Image Source="images/paste.png" />
                 </Button>
             </StackPanel>
         </Border>
 
-        <Border Grid.Row="1" BorderBrush="#FFCBBEBE" BorderThickness="2" CornerRadius="10" Margin="5">
+        <Border Grid.Row="1" BorderBrush="#FFCBBEBE" BorderThickness="2" CornerRadius="10" Margin="5"
+                Background="{StaticResource LinearPanelBrush}">
             <Grid Margin="5">
                 <Grid.RowDefinitions>
                     <RowDefinition Height="*" />
@@ -35,7 +52,7 @@
                 <TextBox Grid.Row="0" Name="inputTextBox" VerticalScrollBarVisibility="Auto" AcceptsReturn="True" Margin="5"/>
 
                 <DockPanel Grid.Row="1" Margin="5">
-                    <Button Content="OK" DockPanel.Dock="Bottom" Width="60" Height="25" HorizontalAlignment="Center"/>
+                    <Button Content="OK" Style="{x:Null}" DockPanel.Dock="Bottom" Width="60" Height="25" HorizontalAlignment="Center"/>
                 </DockPanel>
             </Grid>
         </Border>
