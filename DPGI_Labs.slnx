@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="WpfApp2laba3/WpfApp2laba3.csproj" />
+  <Folder Name="/Элементы решения/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="WpfApp2laba3/WpfApp2laba3.csproj" Id="e4d26bcb-2dfb-4e69-a821-7ff7779bf410" />
 </Solution>

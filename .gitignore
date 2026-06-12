@@ -1,0 +1,7 @@
+.vs/
+[Db]in/
+[Ob]j/
+packages/
+*.db
+*.suo
+*.user

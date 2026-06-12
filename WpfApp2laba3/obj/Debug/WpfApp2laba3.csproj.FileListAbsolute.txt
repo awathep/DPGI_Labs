@@ -12,3 +12,12 @@ C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\obj\Debug\WpfApp2laba3.csproj
 C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\obj\Debug\WpfApp2laba3.csproj.CoreCompileInputs.cache
 C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\obj\Debug\WpfApp2laba3.exe
 C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\obj\Debug\WpfApp2laba3.pdb
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\bin\Debug\EntityFramework.dll
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\bin\Debug\System.Data.SQLite.dll
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\bin\Debug\EntityFramework.xml
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\obj\Debug\WpfApp2l.11072164.Up2Date
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\denmu\source\repos\DPGI_Labs\WpfApp2laba3\bin\Debug\System.Data.SQLite.xml
